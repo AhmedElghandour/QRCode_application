@@ -32,3 +32,10 @@ model Scan {
   os         String?
   browser    String?
 }
+
+model User {
+  id       String @id @default(cuid())
+  username String @unique
+  password String
+}
+
